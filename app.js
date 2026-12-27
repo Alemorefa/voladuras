@@ -239,9 +239,6 @@ function render() {
       case 'calidad':
         renderCalidad(container);
         break;
-      case 'equipos':
-        renderEquipos(container);
-        break;
       case 'contacto':
         renderContacto(container);
         break;
@@ -609,66 +606,6 @@ function renderServicios(container) {
 /* ============================================================
    VIEW: EQUIPOS & TRAYECTORIA
    ============================================================ */
-function renderEquipos(container) {
-  container.innerHTML = `
-    <div class="view-container">
-      <!-- EQUIPOS -->
-      <section class="section-view">
-        <span class="view-kicker">Flota y Capacidad</span>
-        <div class="view-header">
-          <h1>Equipos <span>y Maquinaria</span></h1>
-          <p>Equipamiento industrial propio que asegura autonomía y continuidad en proyectos de gran envergadura.</p>
-        </div>
-        
-        <!-- PROTOTYPE MACHINERY BANNER GRID -->
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:48px;">
-          <img src="assets/perforadora-sandvik.jpg" alt="Pala cargadora SDLG en planta" style="width:100%; height:260px; object-fit:cover; border:1px solid #333;">
-          <img src="assets/flota-cargadora-semirremolques.jpg" alt="Flota Pesada de Cargadoras" style="width:100%; height:260px; object-fit:cover; border:1px solid #333;">
-        </div>
-
-        <div class="equipment-grid">
-          <div class="eq-card">
-            <div class="cat">Perforación</div>
-            <ul>
-              <li><strong>Sandvik Ranger 500</strong><br>5 unidades · Ensayos de frentes</li>
-              <li><strong>Sandvik DX 680</strong><br>3 unidades · Alta productividad</li>
-              <li><strong>Sandvik Ranger DX800R</strong><br>1 unidad · Mod. 2023</li>
-              <li><strong>Furukawa HCR 910 DS</strong><br>Perforadora de orugas rápida</li>
-            </ul>
-          </div>
-          
-          <div class="eq-card">
-            <div class="cat">Compresores</div>
-            <ul>
-              <li><strong>Motocompresor 900Q</strong><br>Presión constante en frentes</li>
-              <li><strong>Sullair 185Q-JD</strong><br>4 unidades · Equipos portátiles 2019</li>
-            </ul>
-          </div>
-          
-          <div class="eq-card">
-            <div class="cat">Logística Vial</div>
-            <ul>
-              <li><strong>Toyota Hilux 4x4</strong><br>6 unidades · Apoyo logístico cantera</li>
-              <li><strong>Camiones Scania / Iveco</strong><br>Flota autorizada para explosivos</li>
-              <li><strong>Semirremolques Randon</strong><br>Despacho directo de big-bags</li>
-            </ul>
-          </div>
-          
-          <div class="eq-card">
-            <div class="cat">Mov. de Suelos</div>
-            <ul>
-              <li><strong>Caterpillar 212</strong><br>Motoniveladora · Conservación</li>
-              <li><strong>Komatsu PC200-7 / PC300</strong><br>Retroexcavadoras de cantera</li>
-              <li><strong>John Deere JD 200 GLC</strong><br>Retroexcavadora heavy mod. 2023</li>
-              <li><strong>SDLG Loader</strong><br>Cargadora frontal 2019</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-    </div>
-  `;
-}
-
 /* ============================================================
    VIEW: CONTACTO
    ============================================================ */
