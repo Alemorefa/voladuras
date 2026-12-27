@@ -49,7 +49,6 @@ body {
   --text-dark:          #64748B;
   --border:             #222936;
   --border-strong:      #303B4E;
-  --logo-filter:        brightness(0) invert(1);
   --hero-overlay:       linear-gradient(135deg, rgba(15, 19, 29, 0.96) 40%, rgba(234, 179, 8, 0.05) 75%, transparent 100%);
   --hero-img-filter:    grayscale(0.4) brightness(0.22);
   --btn-outline-border: rgba(255, 255, 255, 0.15);
@@ -143,7 +142,6 @@ p[style*="font-size: 13px"] {
 #topbar .logo img {
   height: 36px;
   width: auto;
-  filter: var(--logo-filter);
 }
 
 #topbar nav {
@@ -422,6 +420,13 @@ textarea:focus-visible {
   line-height: 1.05;
   color: var(--text-white);
   margin-bottom: 24px;
+}
+
+.hero-content h1 .claim {
+  display: block;
+  font-size: 0.5em;
+  line-height: 1.12;
+  margin-top: 10px;
 }
 
 .hero-content h1 .thin {
@@ -935,12 +940,6 @@ textarea:focus-visible {
   border-bottom-color: var(--gold);
 }
 
-@media (min-width: 992px) {
-  .mineral-card.card-cta-special {
-    grid-column: span 2;
-  }
-}
-
 .tag {
   display: inline-block;
   padding: 4px 10px;
@@ -1362,6 +1361,18 @@ textarea:focus-visible {
   color: var(--text-primary);
   font-size: 14px;
   line-height: 1.5;
+}
+
+.contact-info .detail .txt a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.contact-info .detail .txt a:hover {
+  color: var(--gold);
 }
 
 .contact-info .detail .txt strong {
@@ -2765,4 +2776,15 @@ textarea:focus-visible {
     transition: none !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* ── Animación del camión minero (portada) ── */
+.camion-franja {
+  overflow: hidden;
+  padding-top: 24px;
+}
+
+.camion-franja camion-minero {
+  width: 100%;   /* cruza la pantalla de punta a punta */
+  height: 144px; /* tamaño del camión */
 }

@@ -42,38 +42,6 @@
     industries: ['Sanitarios y vajilla', 'Esmaltes y fritas', 'Porcelana técnica', 'Vidrio óptico'],
     tags: ['Fundente', 'Potásico', 'Cerámico'],
   },
-  albita: {
-    name: 'Albita (Feldespato Sódico)',
-    formula: 'NaAlSi₃O₈',
-    img: 'assets/mineral-albita-sodico.png',
-    description: 'Feldespato sódico de alta pureza. Reduce la temperatura de sinterización y mejora la vitrificación de la masa en pastas y esmaltes.',
-    specs: [
-      { param: 'Na₂O', value: '> 8.5%' },
-      { param: 'Fe₂O₃', value: '< 0.15%' },
-      { param: 'Al₂O₃', value: '16 – 18%' },
-      { param: 'Blancura', value: '> 82° ISO' },
-      { param: 'Granulometría', value: '#200 a #325 Tyler' },
-      { param: 'Proceso', value: 'Molienda seca + clasificación magnética' },
-    ],
-    industries: ['Pastas cerámicas de gres', 'Esmaltes de vajilla', 'Vidrio industrial de envases'],
-    tags: ['Vitrificante', 'Sódico', 'Baja fusión'],
-  },
-  pirofilita: {
-    name: 'Pirofilita',
-    formula: 'Al₂Si₄O₁₀(OH)₂',
-    img: 'assets/mineral-pirofilita.png',
-    description: 'Filosilicato laminar con excelentes propiedades refractarias, lubricantes y dieléctricas. Utilizada en revestimientos de alta temperatura y porcelana eléctrica.',
-    specs: [
-      { param: 'Al₂O₃', value: '> 28%' },
-      { param: 'SiO₂', value: '65 – 70%' },
-      { param: 'Fe₂O₃', value: '< 0.5%' },
-      { param: 'Blancura tras calcinación', value: '> 88° ISO' },
-      { param: 'Granulometría', value: '#200 a #400 Tyler' },
-      { param: 'Temperatura refractaria', value: '> 1580°C' },
-    ],
-    industries: ['Cerámicas refractarias', 'Porcelana eléctrica', 'Recubrimientos industriales', 'Agroquímicos'],
-    tags: ['Refractario', 'Dieléctrico', 'Laminar'],
-  },
   baritina: {
     name: 'Baritina',
     formula: 'BaSO₄',
@@ -131,7 +99,7 @@ const MALLAS = [
       { name: 'Esmaltes y fritas', desc: 'Cobertura total de grano en aplicaciones vidriadas de altísima definición.' },
       { name: 'Farmacia / Cosmética', desc: 'Relleno de talcos y polvos de alta finura con especificación USP.' },
     ],
-    minerals: ['Cuarzo', 'Pirofilita', 'Baritina'],
+    minerals: ['Cuarzo', 'Baritina'],
   },
   {
     num: '#325',
@@ -140,7 +108,7 @@ const MALLAS = [
       { name: 'Sanitarios (WC/lavabos)', desc: 'Requisito de malla estándar para pasta de porcelana sanitaria de primera calidad.' },
       { name: 'Porcelana técnica', desc: 'Componente fundente en piezas de baja absorción y alta densidad.' },
     ],
-    minerals: ['Feldespato Potásico', 'Albita', 'Cuarzo'],
+    minerals: ['Feldespato Potásico', 'Cuarzo'],
   },
   {
     num: '#200',
@@ -149,7 +117,7 @@ const MALLAS = [
       { name: 'Cerámica de revestimiento', desc: 'Mezclas de cuerpo cerámico para gres y azulejos de alta resistencia.' },
       { name: 'Vidrio especial', desc: 'Fusiones de SiO₂ de alta pureza para borosilicato y vidrio neutro.' },
     ],
-    minerals: ['Cuarzo', 'Albita', 'Baritina', 'Pirofilita'],
+    minerals: ['Cuarzo', 'Baritina'],
   },
   {
     num: '#120',
@@ -167,7 +135,7 @@ const MALLAS = [
       { name: 'Porcelana eléctrica', desc: 'Componente refractario en aisladores de alta tensión (norma IEC 60672).' },
       { name: 'Agroquímicos', desc: 'Soporte y diluyente en formulaciones de insecticidas en polvo.' },
     ],
-    minerals: ['Pirofilita', 'Feldespato Potásico'],
+    minerals: ['Feldespato Potásico'],
   },
   {
     num: '#30/80',
@@ -341,12 +309,12 @@ function renderHome(container) {
         <div class="hero-content">
           <div class="tag">San Luis · Argentina</div>
           <h1>
-            Molienda &amp; Voladuras<br>
-            <span>de Minerales</span>
+            Molienda de Minerales<br>
+            <span class="claim">y servicios de perforación y voladuras</span>
             <span class="thin">40+ años de precisión en procesamiento de no metalíferos</span>
           </h1>
           <p>
-            Procesamiento de feldespato, cuarzo, albita y pirofilita en granulometrías certificadas para minería e industria de alta complejidad.
+            Procesamiento de feldespato, cuarzo y derivados en granulometrías certificadas para minería e industria de alta complejidad.
           </p>
           <div class="hero-buttons">
             <a href="?view=servicios" onclick="event.preventDefault(); window.navigate('?view=servicios')" class="btn btn-primary">Nuestros servicios</a>
@@ -393,6 +361,11 @@ function renderHome(container) {
           </div>
         </div>
       </section>
+
+      <!-- ANIMACIÓN: CAMIÓN MINERO -->
+      <div class="camion-franja">
+        <camion-minero fondo="transparente" tema="oscuro" color="#eab308" guiado-por-scroll logo="assets/logo-vsl.png"></camion-minero>
+      </div>
 
       <!-- PROTOTYPE GALLERY GRID (MASSIVE IMAGES OPTIMIZATION) -->
       <section class="section-view">
@@ -603,7 +576,7 @@ function renderServicios(container) {
             <div class="num">01</div>
             <h3>Molienda de Minerales</h3>
             <p>
-              Molienda seca controlada de cuarzo, feldespato, albita y pirofilita. Granulometrías desde malla #8/20 hasta malla #400 Tyler con remoción ferrosa magnética.
+              Molienda seca controlada de feldespato, cuarzo y derivados. Granulometrías desde malla #8/20 hasta malla #400 Tyler con remoción ferrosa magnética.
             </p>
             <a href="?view=yacimientos" onclick="event.preventDefault(); window.navigate('?view=yacimientos')" class="arrow">Ver yacimientos →</a>
           </div>
@@ -713,7 +686,7 @@ function renderContacto(container) {
           <div class="contact-info">
             <h3>Voladuras San Luis S.R.L.</h3>
             <p>
-              Nuestro equipo comercial y de soporte técnico atiende los requerimientos industriales de todo el país. Para solicitar cotizaciones de lotes o programar visitas técnicas a la planta de Villa de Praga, completá el formulario de cotización o contactanos directamente.
+              Nuestro equipo comercial y de soporte técnico atiende los requerimientos industriales de todo el país. Para solicitar cotizaciones de lotes o programar visitas técnicas a la planta de Villa de Praga, escribinos por WhatsApp o por correo electrónico.
             </p>
             
             <div class="detail">
@@ -726,14 +699,14 @@ function renderContacto(container) {
             <div class="detail">
               <div class="txt">
                 <strong>Teléfono Comercial B2B</strong>
-                +54 9 2665 00-9836 (Oficina Molienda) · Lunes a Viernes de 8:00 a 17:00hs.
+                <a href="https://wa.me/5492665009836" target="_blank" rel="noopener">+54 9 2665 00-9836</a> (Oficina Molienda) · Lunes a Viernes de 8:00 a 17:00hs.
               </div>
             </div>
             
             <div class="detail">
               <div class="txt">
                 <strong>Correo Electrónico</strong>
-                voladurasssanluis@gmail.com · moliendavsl@gmail.com
+                <a href="mailto:voladurassanluis@gmail.com">voladurassanluis@gmail.com</a> · <a href="mailto:moliendavsl@gmail.com">moliendavsl@gmail.com</a>
               </div>
             </div>
             
@@ -784,8 +757,6 @@ function renderYacimientos(container) {
     { key: 'cuarzo', type: 'yacimiento' },
     { key: 'feldespato_potosico', type: 'yacimiento' },
     { key: 'fluorita', type: 'yacimiento' },
-    { key: 'albita', type: 'maquila' },
-    { key: 'pirofilita', type: 'maquila' },
     { key: 'baritina', type: 'maquila' },
     { key: 'chamote', type: 'maquila' }
   ];
