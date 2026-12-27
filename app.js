@@ -301,7 +301,7 @@ function renderHome(container) {
       <!-- HERO -->
       <section class="hero">
         <div class="bg">
-          <img src="assets/operacion-frente-cantera.jpeg" alt="Frente de cantera Voladuras San Luis">
+          <img src="assets/operacion-frente-cantera.jpg" alt="Acceso a la planta de Voladuras San Luis">
           <div class="overlay"></div>
           <div class="grid-overlay"></div>
           <div class="accent-line"></div>
@@ -376,8 +376,8 @@ function renderHome(container) {
         <div class="gallery-grid" style="grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px;">
           <!-- Primeras 3 fotos visibles inicialmente -->
           <div>
-            <img src="assets/operacion-frente-cantera.jpeg" alt="Frente de Cantera" style="height:220px; width:100%; object-fit:cover;">
-            <p style="font-size:11px; color:var(--text-dark); margin-top:6px; text-transform:uppercase; font-weight:700;">Frente de Cantera</p>
+            <img src="assets/operacion-frente-cantera.jpg" alt="Cartel de acceso a planta" style="height:220px; width:100%; object-fit:cover;">
+            <p style="font-size:11px; color:var(--text-dark); margin-top:6px; text-transform:uppercase; font-weight:700;">Acceso a Planta</p>
           </div>
           <div>
             <img src="assets/planta-molienda.jpg" alt="Planta de Molienda" style="height:220px; width:100%; object-fit:cover;">
@@ -394,11 +394,11 @@ function renderHome(container) {
             <p style="font-size:11px; color:var(--text-dark); margin-top:6px; text-transform:uppercase; font-weight:700;">Perforadora Sandvik Ranger DX800R</p>
           </div>
           <div class="hidden-photo" style="display: none;">
-            <img src="assets/rampa-transporte.jpeg" alt="Zaranda" style="height:220px; width:100%; object-fit:cover;">
+            <img src="assets/rampa-transporte.jpg" alt="Zaranda" style="height:220px; width:100%; object-fit:cover;">
             <p style="font-size:11px; color:var(--text-dark); margin-top:6px; text-transform:uppercase; font-weight:700;">Zaranda</p>
           </div>
           <div class="hidden-photo" style="display: none;">
-            <img src="assets/perforadora-sandvik.jpeg" alt="Pala Cargadora" style="height:220px; width:100%; object-fit:cover;">
+            <img src="assets/perforadora-sandvik.jpg" alt="Pala Cargadora" style="height:220px; width:100%; object-fit:cover;">
             <p style="font-size:11px; color:var(--text-dark); margin-top:6px; text-transform:uppercase; font-weight:700;">Pala Cargadora en Cantera</p>
           </div>
           <div class="hidden-photo" style="display: none;">
@@ -426,7 +426,7 @@ function renderHome(container) {
             <p style="font-size:11px; color:var(--text-dark); margin-top:6px; text-transform:uppercase; font-weight:700;">Depósito General</p>
           </div>
           <div class="hidden-photo" style="display: none;">
-            <img src="assets/frente-pizarra-mineral.jpeg" alt="Frente Pizarra" style="height:220px; width:100%; object-fit:cover;">
+            <img src="assets/frente-pizarra-mineral.jpg" alt="Frente Pizarra" style="height:220px; width:100%; object-fit:cover;">
             <p style="font-size:11px; color:var(--text-dark); margin-top:6px; text-transform:uppercase; font-weight:700;">Frente Pizarra Mineral</p>
           </div>
           <div class="hidden-photo" style="display: none;">
@@ -442,7 +442,7 @@ function renderHome(container) {
             <p style="font-size:11px; color:var(--text-dark); margin-top:6px; text-transform:uppercase; font-weight:700;">Reservas de Explotación</p>
           </div>
           <div class="hidden-photo" style="display: none;">
-            <img src="assets/camion-transporte.png" alt="Camión Logística B2B" style="height:220px; width:100%; object-fit:cover;">
+            <img src="assets/camion-transporte.jpg" alt="Camión Logística B2B" style="height:220px; width:100%; object-fit:cover;">
             <p style="font-size:11px; color:var(--text-dark); margin-top:6px; text-transform:uppercase; font-weight:700;">Logística y Transporte B2B</p>
           </div>
         </div>
@@ -525,8 +525,8 @@ function renderNosotros(container) {
           <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
             <img src="assets/naves-trituracion.jpg" alt="Molienda" style="width:100%; height:180px; object-fit:cover; border:1px solid #333;">
             <img src="assets/camion-carga-mineral.jpg" alt="Camión cargado con mineral" style="width:100%; height:180px; object-fit:cover; border:1px solid #333;">
-            <img src="assets/rampa-transporte.jpeg" alt="Acceso" style="width:100%; height:180px; object-fit:cover; border:1px solid #333;">
-            <img src="assets/yacimiento-calizo.jpeg" alt="Yacimiento Calizo" style="width:100%; height:180px; object-fit:cover; border:1px solid #333;">
+            <img src="assets/rampa-transporte.jpg" alt="Zaranda de clasificación" style="width:100%; height:180px; object-fit:cover; border:1px solid #333;">
+            <img src="assets/yacimiento-calizo.jpg" alt="Acopio de material molido" style="width:100%; height:180px; object-fit:cover; border:1px solid #333;">
           </div>
           
           <div class="text">
@@ -540,7 +540,7 @@ function renderNosotros(container) {
             
             <div class="feature">
               <div class="dot"></div>
-              <span>40 años liderando el abastecimiento minero en Cuyo.</span>
+              <span>42 años liderando el abastecimiento minero en Cuyo.</span>
             </div>
             <div class="feature">
               <div class="dot"></div>
@@ -592,7 +592,7 @@ function renderServicios(container) {
           </div>
           
           <div class="service-card" style="padding-top:20px;">
-            <img src="assets/camion-transporte.png" alt="Fletes y Transporte" style="width:100%; height:150px; object-fit:cover; margin-bottom:20px; border:1px solid #1a1a1a;">
+            <img src="assets/camion-transporte.jpg" alt="Fletes y Transporte" style="width:100%; height:150px; object-fit:cover; margin-bottom:20px; border:1px solid #1a1a1a;">
             <div class="num">03</div>
             <h3>Servicios de Fletes</h3>
             <p>
@@ -622,7 +622,7 @@ function renderEquipos(container) {
         
         <!-- PROTOTYPE MACHINERY BANNER GRID -->
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:48px;">
-          <img src="assets/perforadora-sandvik.jpeg" alt="Sandvik DX680" style="width:100%; height:260px; object-fit:cover; border:1px solid #333;">
+          <img src="assets/perforadora-sandvik.jpg" alt="Pala cargadora SDLG en planta" style="width:100%; height:260px; object-fit:cover; border:1px solid #333;">
           <img src="assets/flota-cargadora-semirremolques.jpg" alt="Flota Pesada de Cargadoras" style="width:100%; height:260px; object-fit:cover; border:1px solid #333;">
         </div>
 
@@ -632,7 +632,7 @@ function renderEquipos(container) {
             <ul>
               <li><strong>Sandvik Ranger 500</strong><br>5 unidades · Ensayos de frentes</li>
               <li><strong>Sandvik DX 680</strong><br>3 unidades · Alta productividad</li>
-              <li><strong>Sandvik DX 800</strong><br>1 unidad · Mod. 2023</li>
+              <li><strong>Sandvik Ranger DX800R</strong><br>1 unidad · Mod. 2023</li>
               <li><strong>Furukawa HCR 910 DS</strong><br>Perforadora de orugas rápida</li>
             </ul>
           </div>
@@ -770,7 +770,7 @@ function renderYacimientos(container) {
     if (item.type === 'yacimiento') {
       kicker = `0${mineralIndex++} — Cantera Propia`;
     } else {
-      kicker = 'Otros Yacimientos';
+      kicker = 'Otros Minerales';
     }
 
     return `
@@ -1012,7 +1012,7 @@ function renderCalidad(container) {
   `).join('');
 
   const labParams = [
-    { name: 'Blancura (ISO 2470)', value: '> 92° ISO', method: 'Espectrofotómetro de reflectancia d/8°' },
+    { name: 'Blancura (ISO 2470-1)', value: '> 92° ISO', method: 'Espectrofotómetro de reflectancia d/8°' },
     { name: 'Fe₂O₃ (Cero Hierro)', value: '< 0.015%', method: 'FRX / Espectrometría de plasma (ICP)', showChart: true },
     { name: 'Tamizado Tyler', value: '±2% retención máx.', method: 'Tamizado húmedo rotativo' },
     { name: 'Humedad de despacho', value: '< 0.5%', method: 'Termobalanza infrarroja a 105°C' }
@@ -1100,7 +1100,7 @@ function renderCalidad(container) {
                     </div>
                     <div class="hsb-item">
                       <span class="hsb-label">Blancura Garantizada</span>
-                      <span class="hsb-val">92° ISO</span>
+                      <span class="hsb-val">&gt; 92° ISO</span>
                       <span class="hsb-desc">Medición espectrofotométrica ISO 2470-1</span>
                     </div>
                   </div>
