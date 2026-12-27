@@ -316,6 +316,7 @@ function renderHome(container) {
           <div class="hero-buttons">
             <a href="?view=servicios" onclick="event.preventDefault(); window.navigate('?view=servicios')" class="btn btn-primary">Nuestros servicios</a>
             <a href="?view=contacto" onclick="event.preventDefault(); window.navigate('?view=contacto')" class="btn btn-outline">Contacto técnico</a>
+            <a href="https://voladurassanluis.com.ar/" target="_blank" rel="noopener" class="btn btn-outline btn-externo">Perforación y voladuras<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </div>
         </div>
         <div class="hero-scroll"><span></span></div>
